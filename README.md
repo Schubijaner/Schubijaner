@@ -9,35 +9,16 @@
 
 ## `$ cat about.md`
 
-I'm a **Business Informatics** student specializing in **AI Engineering** and **Data Engineering**. I like building systems that sit exactly where business processes meet technology: AI agents that answer real questions, pipelines that turn raw data into decisions, and products that make complex workflows feel simple.
+I'm a **Business Informatics** student specializing in **AI Engineering** and **Data Engineering**. I work with tools like **dbt** and **Snowflake** to process and model large-scale data, and I apply machine learning — from **clustering** and **classification** to AI agents and RAG systems — to turn that data into decisions. I like building systems that sit exactly where business processes meet technology.
 
 ```yaml
 name: Lukas Tyroller
 focus: [AI Engineering, Data Engineering]
-building: [AI agents, RAG systems, data-driven products]
-interests: [process automation, machine learning, analytics]
+tools: [dbt, Snowflake, Python]
+expertise: [big data processing, data pipelines, data modeling]
+machine_learning: [clustering, classification, RAG, AI agents]
+interests: [process automation, analytics, intelligent systems]
 currently: studying Business Informatics
-```
-
-## `$ ls projects/`
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**visa-agent**](https://github.com/Schubijaner/visa-agent) | RAG assistant for visa information with web scraping, semantic caching and a chat UI | LangChain · LangGraph · Pinecone · Streamlit |
-| [**reg-agent**](https://github.com/Schubijaner/reg-agent) | Forensic AI agent that analyzes Windows Registry artifacts and explains its findings | LangChain · FastAPI · React |
-| [**defence-hackathon**](https://github.com/Schubijaner/defence-hackathon) | Real-time drone detection from audio using a CNN and transformer models | TensorFlow/Keras · Hugging Face · Python |
-| [**uni-pilot**](https://github.com/Schubijaner/uni-pilot) | Personal roadmap platform that guides students from enrollment to their career goal | React · TypeScript · FastAPI |
-| [**inflation-mirage**](https://github.com/Schubijaner/inflation-mirage) | Data analysis of perceived vs. official inflation, with time-series and correlation studies | FastAPI · React Native · Python |
-
-## `$ tree stack/`
-
-```text
-stack/
-├── ai-ml/        LangChain · LangGraph · RAG · TensorFlow/Keras · Hugging Face
-├── data/         Python · data analysis · time series · Pinecone (vector search)
-├── backend/      FastAPI · REST APIs · Docker
-├── frontend/     React · TypeScript · Streamlit
-└── tools/        Git · GitHub Actions · Linux
 ```
 
 ## `$ github --top-languages`
